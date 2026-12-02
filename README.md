@@ -1,6 +1,6 @@
 # Quentin Bredon (@Creepano)
 
-Étudiant en **L3 Informatique**, intéressé par l'**Intelligence Artificielle**, l'**algorithmique & le traitement d'image**, le développement bas niveau et l'automatisation logicielle.
+Étudiant en **L3 Informatique** (Université de Bourgogne), spécialisé en **Data, Bases de Données et Intelligence Artificielle** — à la recherche d'une alternance pour septembre 2027.
 
 ## Projets mis en avant
 
